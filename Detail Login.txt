@@ -1,0 +1,14 @@
+Admin dashboard Login : admin@kaushalschoolfurniture.in
+password: admin@123
+
+Company Name : Kaushal School Furniture
+Address: Near Ashoka Book Depot, Patiala Chowk, Jind, Haryana - 126102
+Mobile Number : +91-8307477229, +91-8307074231
+
+Cloudinary Details:
+Cloud Name: drcfeoi6p
+Upload Preset: kaushalschoolfurniture
+
+Firebase Configuration:
+Project ID: kaushalschoolfurniture-9ff71
+Database URL: https://kaushalschoolfurniture-9ff71-default-rtdb.asia-southeast1.firebasedatabase.app
